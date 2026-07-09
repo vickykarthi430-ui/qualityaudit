@@ -1,0 +1,6 @@
+{
+  "name": "Quality Control & Vendor Quality Analytics",
+  "description": "Full-stack quality assurance tracker with cost chargebacks, payment audits, and automated cron jobs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
